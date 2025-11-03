@@ -1,5 +1,5 @@
 ---
 icon: fas fa-file-text
-order: 2
+order: 1
 title: ADR Templates
 ---
