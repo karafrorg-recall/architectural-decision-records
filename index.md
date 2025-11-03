@@ -13,12 +13,6 @@ Put it simply, ADR can help you understand the reasons for a chosen architectura
 The collection of ADRs created and maintained in a project constitute its *decision log*.
 All these are within the topic of Architectural Knowledge Management (AKM), but ADR usage can be extended to design and other decisions ("any decision record").
 
-The aim of the [GitHub adr organization](https://github.com/adr) is to:
-
-1. Motivate the need for and benefits of AD capturing and establish a common vocabulary.
-2. Strengthen the tooling around ADRs, in support of agile practices as well as iterative and incremental engineering processes.
-3. Provide pointers to public knowledge in the context of AKM and ADRs.
-
 ## ADRs in the Media
 
 - The [Azure Well-Architected Framework](https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record) features ADRs and this website (10/11/2024).
@@ -30,7 +24,6 @@ The aim of the [GitHub adr organization](https://github.com/adr) is to:
 ## Background Information
 
 <!-- ## Sustainable Architectural Decisions -->
-The work in the adr organization is based on the guidelines and principles in [Sustainable Architectural Decisions](https://www.infoq.com/articles/sustainable-architectural-design-decisions) by Zdun et al., for instance the Y-statement format suggested in that article.
 
 More general background information and ADR guidance is available:
 
